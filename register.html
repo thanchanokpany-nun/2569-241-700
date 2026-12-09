@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<div align="center">
+
+<h3>เพิ่มข้อมูลสมาชิก เคเอฟซี รีวอร์ดส</h3>
+
+<p>รับสิทธิประโยชน์ โปรโมชั่น ส่วนลด ของแถม และ</p>
+
+<ul>
+<li>สิทธิพิเศษในกิจกรรมต่างๆของเคเอฟซี</li>
+<li>ปรับแต่งรายการโปรดของคุณ</li>
+<li>สั่งซื้อแบบรับที่ร้านหรือจัดส่ง</li>
+</ul>
+
+<form>
+ชื่อจริง* <input type="text" required><br><br>
+
+นามสกุล* <input type="text" required><br><br>
+
+ที่อยู่อีเมล <input type="email"><br><br>
+
+เบอร์มือถือ* <input type="tel" required><br><br>
+
+<p>วันเดือนปีเกิด*</p>
+
+<select required>
+<option value="">วัน</option>
+<script>
+for(let i=1;i<=31;i++)
+document.write("<option>"+i+"</option>");
+</script>
+</select>
+
+<select required>
+<option value="">เดือน</option>
+<script>
+for(let i=1;i<=12;i++)
+document.write("<option>"+i+"</option>");
+</script>
+</select>
+
+<select required>
+<option value="">ปี</option>
+<script>
+for(let i=2026;i>=1950;i--)
+document.write("<option>"+i+"</option>");
+</script>
+</select>
+
+<br><br>
+<button type="submit">บันทึกข้อมูล</button>
+
+</form>
+</div>
+
+</body>
+</html>
